@@ -80,7 +80,7 @@ We collect raw data from twitter with keywords, 2019-2022.
 | 15 | Harmonize |
 | 16 | Other |
 | 17 | Flaunt |
-| 18 | Ccompete |
+| 18 | Beat compete |
 | 19 | Turn to |
 | 20 | Agree |
 
