@@ -42,6 +42,48 @@ We collect raw data from twitter with keywords, 2019-2022.
 
 <img src="labels.png" width="520" >
 
+**Emotions**
+
+| ID | Label |
+| --- | --- |
+| 0 | disgust |
+| 1 | calm |
+| 2 | Happy |
+| 3 | Bored |
+| 4 | neutral |
+| 5 | excited |
+| 6 | proud |
+| 7 | Sad |
+| 8 | Anger |
+| 9 | Superise |
+| 10 | Fear |
+
+**Intentions**
+
+| ID | Label |
+| --- | --- |
+| 0 | Criticize |
+| 1 | Disagree |
+| 2 | Help |
+| 3 | Inform |
+| 4 | Have fun |
+| 5 | Social life |
+| 6 | Celebrating |
+| 7 | Cormfort |
+| 8 | Advise |
+| 9 | Teaching |
+| 10 | Thank |
+| 11 | Taunt |
+| 12 | Question |
+| 13 | Introduce |
+| 14 | Inspiring |
+| 15 | Harmonize |
+| 16 | Other |
+| 17 | Flaunt |
+| 18 | Ccompete |
+| 19 | Turn to |
+| 20 | Agree |
+
 ### c. Multimodal Intention and Emotion Annotation
 
 #### Dataset Statistics
